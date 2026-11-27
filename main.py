@@ -23,7 +23,7 @@ petugas_jadwal = {
 def main() -> None:
     load_dotenv()
     agent = create_deep_agent(
-        model="openrouter:anthropic/claude-haiku-4.5",
+        model="openrouter:deepseek/deepseek-v4.1-flash-1017",
         system_prompt="Kamu petugas pendaftaran. Baca /skills/appointment/SKILL.md dan ikuti prosedurnya.",
         tools=[buat_janji],
         subagents=[petugas_jadwal],

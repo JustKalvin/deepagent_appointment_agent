@@ -35,7 +35,7 @@ uv sync
 
 ## 3. Isi API key OpenRouter
 
-Buat API key dari akun OpenRouter yang memiliki akses ke model `anthropic/claude-haiku-4.5`. [Halaman API key OpenRouter](https://openrouter.ai/settings/keys)
+Buat API key dari akun OpenRouter yang memiliki akses ke model `deepseek/deepseek-v4.1-flash-1017`. [Halaman API key OpenRouter](https://openrouter.ai/settings/keys)
 
 Jika sudah punya `.env` di folder yang sama dengan `main.py`, langsung buka file itu. Jika belum, buat salinannya dari `.env.example`. Di PowerShell, gunakan perintah berikut.
 
