@@ -1,0 +1,34 @@
+{
+  "pencarian_terakhir": null,
+  "nomor_berikutnya": 1,
+  "slot": {
+    "M01": {
+      "poli": "mata",
+      "dokter": "dr. Rani",
+      "tanggal": "2026-12-01",
+      "jam": "09.00",
+      "janji": null
+    },
+    "M02": {
+      "poli": "mata",
+      "dokter": "dr. Rani",
+      "tanggal": "2026-12-01",
+      "jam": "14.00",
+      "janji": null
+    },
+    "G01": {
+      "poli": "gigi",
+      "dokter": "drg. Dimas",
+      "tanggal": "2026-12-01",
+      "jam": "10.00",
+      "janji": null
+    },
+    "G02": {
+      "poli": "gigi",
+      "dokter": "drg. Dimas",
+      "tanggal": "2026-12-01",
+      "jam": "15.00",
+      "janji": null
+    }
+  }
+}

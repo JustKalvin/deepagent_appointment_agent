@@ -1,0 +1,6 @@
+.env
+!.env.example
+.venv/
+__pycache__/
+jadwal.json.lock
+jadwal.tmp
